@@ -44,7 +44,7 @@ A small REST API built with Node.js, Express and MongoDB/Mongoose for the practi
    ```bash
    npm run dev
    ```
-
+<!-- // -->
 7. Open `http://localhost:5000` in a browser. The API information should appear.
 
 ## API endpoints
